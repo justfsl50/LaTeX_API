@@ -1,0 +1,11 @@
+*.aux
+*.log
+*.out
+*.pdf
+__pycache__/
+.env
+generated/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
